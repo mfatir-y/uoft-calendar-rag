@@ -47,6 +47,9 @@ Requires Python 3.11 or newer and [Ollama](https://ollama.com/download).
 
 ## Usage
 
+- Fetch the seed pages (set `contact` in `config.toml` or the
+  `SCRAPER_CONTACT` environment variable first): `python -m scraper.fetch`
+- Clean them into `data/pages.json`: `python -m scraper.clean`
 - Ask a question: `python -m rag.ask "question"`
 - Run the evaluation: `python -m eval.run_eval`
 - Run tests: `pytest`

@@ -10,6 +10,7 @@ __pycache__/
 
 # Data that is cached or regenerated
 data/raw/
+data/pages.json
 data/embeddings.npy
 
 # Personal Claude Code instructions

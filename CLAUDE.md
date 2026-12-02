@@ -56,6 +56,8 @@ config.toml  LLM model, chunk cap, overlap, top-k, request delay
 
 These are the intended entry points. Update this section as they come to exist.
 
+- Fetch the seed pages into the cache: `python -m scraper.fetch`
+- Clean the cache into `data/pages.json`: `python -m scraper.clean`
 - Ask a question: `python -m rag.ask "question"`
 - Run the evaluation: `python -m eval.run_eval`
 - Run tests: `pytest`

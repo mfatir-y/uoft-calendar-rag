@@ -12,3 +12,7 @@ top_k = 5
 
 [scraper]
 request_delay_seconds = 1.0
+# Contact address for the User-Agent. Required before fetching. This file is
+# committed, so if the repo is public you may prefer the SCRAPER_CONTACT
+# environment variable, which takes precedence.
+contact = ""
